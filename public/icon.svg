@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1e2d44"/>
+      <stop offset="100%" stop-color="#111927"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffe184"/>
+      <stop offset="100%" stop-color="#e5a024"/>
+    </linearGradient>
+    <linearGradient id="cab" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#df4d3f"/>
+      <stop offset="100%" stop-color="#b23025"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Full-bleed twilight sky background -->
+  <rect width="512" height="512" fill="url(#bg)"/>
+
+  <!-- Subtle snow-dusted alpine peaks -->
+  <path d="M0 355 L110 240 L210 330 L320 220 L435 315 L512 265 L512 512 L0 512 Z" fill="#243752"/>
+  <path d="M110 240 L146 274 L122 282 L100 268 L84 280 Z" fill="#dceaf8"/>
+  <path d="M320 220 L365 258 L338 268 L316 250 L292 266 Z" fill="#dceaf8"/>
+
+  <!-- Ground snow mound -->
+  <path d="M0 375 Q140 345 270 372 T512 365 L512 512 L0 512 Z" fill="#e8f2fc"/>
+
+  <!-- Snowflake crest top center -->
+  <g stroke="#9bd4f5" stroke-width="10" stroke-linecap="round" opacity="0.92">
+    <line x1="256" y1="86" x2="256" y2="150"/>
+    <line x1="224" y1="118" x2="288" y2="118"/>
+    <line x1="234" y1="96" x2="278" y2="140"/>
+    <line x1="278" y1="96" x2="234" y2="140"/>
+  </g>
+  <circle cx="256" cy="118" r="10" fill="#f5c258"/>
+
+  <!-- Cozy Snowplow Truck Silhouette (kept inside 80% safe zone for maskable compatibility) -->
+  <g transform="translate(88, 178)">
+    <!-- Rear timber salt hopper -->
+    <rect x="20" y="96" width="96" height="58" rx="10" fill="#8f6239"/>
+    <polygon points="32,96 68,54 108,96" fill="#f7e4ba"/>
+
+    <!-- Crimson cab -->
+    <rect x="110" y="48" width="122" height="106" rx="14" fill="url(#cab)"/>
+    <!-- Windshield -->
+    <rect x="148" y="64" width="68" height="44" rx="8" fill="#1e324a"/>
+    <path d="M156 72 L176 72 L162 100 L156 100 Z" fill="#74c6e8" opacity="0.45"/>
+
+    <!-- Rotating amber beacon -->
+    <rect x="154" y="24" width="32" height="24" rx="8" fill="url(#gold)"/>
+    <circle cx="170" cy="34" r="24" fill="#ffcf54" opacity="0.22"/>
+
+    <!-- Heavy front hood & headlight -->
+    <rect x="224" y="90" width="46" height="64" rx="10" fill="url(#cab)"/>
+    <rect x="258" y="108" width="14" height="20" rx="4" fill="#ffe9a8"/>
+
+    <!-- Golden angled curved plow blade -->
+    <path d="M266 94 Q326 112 314 176 L278 176 Q290 132 254 114 Z" fill="url(#gold)"/>
+    <rect x="262" y="132" width="24" height="14" rx="4" fill="#262c36"/>
+
+    <!-- Chunky off-road wheels -->
+    <circle cx="76" cy="166" r="34" fill="#1b2028"/>
+    <circle cx="76" cy="166" r="16" fill="#d9e1ea"/>
+    <circle cx="212" cy="166" r="34" fill="#1b2028"/>
+    <circle cx="212" cy="166" r="16" fill="#d9e1ea"/>
+  </g>
+</svg>
